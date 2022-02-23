@@ -1,4 +1,8 @@
-
+# Prerequisites
+For metric tracking to work:
+1. Robot must extend OutliersRobot
+2. RobotContainer must extend OutliersContainers
+3. There must be a writeable thumbdrive in the RoboRio's USB port
 
 
 # Adding Metric Tracking to a SubSystem
